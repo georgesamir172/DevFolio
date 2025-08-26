@@ -1,0 +1,579 @@
+*{
+    scroll-padding-top: 68px;
+}
+a{
+    text-decoration: none;
+}
+h2{
+    font-size: 22.4px;
+    padding-top: 6.4px;
+    margin-bottom: 8px;
+}
+.bg-color-f5{
+    background-color: #F5F5F5;
+}
+.color-4e{
+    color: #4E4E4E;
+}
+.title{
+    margin-bottom: 64px;
+    display: flex;
+    flex-flow: column wrap;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+.title h3{
+    font-size: 48px;
+    margin-bottom:8px;
+    font-weight: bold;
+}
+.sub-sec-title{
+    position: relative;
+}
+.sub-sec-title h5{
+    font-size: 32px;
+}
+.sub-sec-title::after{
+    content:"";
+    position:absolute;
+    background-color: #0078ff;
+    left:0%;
+    bottom:-10px;
+    width:100px;
+    height:3px;
+}
+.p{
+    font-size: 16px;
+    margin-bottom:16px;
+}
+.title::after{
+    content:"";
+    position:absolute;
+    background-color: #0078ff;
+    left:50%;
+    bottom:-10px;
+    width:40px;
+    height:5px;
+    transform: translate(-50%,-50%);
+}
+.grass-fixed-bg{
+    background-image: linear-gradient(rgba(0, 120, 255,0.7) , rgba(0, 120, 255,0.7)) , url("./../images/grass-bg.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+.box-shadow-main{
+   box-shadow:0 1px 1px 0 rgba(0, 0, 0, 0.06), 0 2px 5px 0 rgba(0, 0, 0, 0.2);
+}
+.box-shadow-card{
+    box-shadow: 0 13px 8px -10px rgba(0, 0, 0, 0.1);
+}
+/* start of nav bar */
+.dropdown-submenu{
+    display: none;
+}
+.main-sub-menu:hover .dropdown-submenu{
+    display: block;
+    position: absolute;
+    left:100%;
+    top:-7%;
+}
+.navbar-logo{
+    font-size: 28px;
+}
+.nav-item a{
+    font-size: 18px;
+}
+#navbar{
+    background-color: rgba(0,0,0,0.8); 
+    /* navbar should have navbar-dark class without background 
+    but because i can not change navbar color on scrolling 
+    i set this background-color to see navbar clearly on scrolling */
+}
+.navbar-nav .nav-link{
+    margin:0 5px;
+}
+.navbar-nav .nav-link:hover{
+    border-bottom:2px solid white;
+}
+.navbar-nav .nav-link.active{
+    border-bottom:2px solid white;
+}
+/* end of nav bar */
+
+/* start of header */
+.header-div{
+    background-image: linear-gradient(rgba(0,0,0,0.5) , rgba(0,0,0,0.5)) , url("./../images/header-bg.jpg")  ;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    color:white;
+}
+.header-div p::after{
+    content:"";
+    animation: typing 10s ease-out infinite;
+}
+@keyframes typing{
+    0%{
+        content:"|"
+    }
+    /* Designer word */
+    1%{
+        content:"D|"
+    }
+    2%{
+        content:"De|"
+    }
+    3%{
+        content:"Des|"
+    }
+    4%{
+        content:"Desi|"
+    }
+    5%{
+        content:"Desig|"
+    }
+    6%{
+        content:"Design|"
+    }
+    7%{
+        content:"Designe|"
+    }
+    8%{
+        content:"Designer|"
+    }
+
+
+    19%{
+        content:"Designer|"
+    }
+    20%{
+        content:"Designe|"
+    }
+    21%{
+        content:"Design|"
+    }
+    22%{
+        content:"Desig|"
+    }
+    23%{
+        content:"Desi|"
+    }
+    24%{
+        content:"Des|"
+    }
+    25%{
+        content:"De|"
+    }
+    /* Developer word */
+    26%{
+        content:"Dev|"
+    }
+    27%{
+        content:"Deve|"
+    }
+    28%{
+        content:"Devel|"
+    }
+    29%{
+        content:"Develo|"
+    }
+    30%{
+        content:"Develop|"
+    }
+    31%{
+        content:"Develope|"
+    }
+    32%{
+        content:"Developer|"
+    }
+
+
+    38%{
+        content:"Developer|"
+    }
+    39%{
+        content:"Develope|"
+    }
+    40%{
+        content:"Develop|"
+    }
+    41%{
+        content:"Develo|"
+    }
+    42%{
+        content:"Devel|"
+    }
+    43%{
+        content:"Deve|"
+    }
+    44%{
+        content:"Dev|"
+    }
+    45%{
+        content:"De|"
+    }
+    46%{
+        content:"D|"
+    }
+    47%{
+        content:"|"
+    }
+    /* Freelancer word */
+    48%{
+        content:"F|"
+    }
+    49%{
+        content:"Fr|"
+    }
+    50%{
+        content:"Fre|"
+    }
+    51%{
+        content:"Free|"
+    }
+    52%{
+        content:"Freel|"
+    }
+    53%{
+        content:"Freela|"
+    }
+    54%{
+        content:"Freelan|"
+    }
+    55%{
+        content:"Freelanc|"
+    }
+    56%{
+        content:"Freelance|"
+    }
+    57%{
+        content:"Freelancer|"
+    }
+
+
+    63%{
+        content:"Freelancer|"
+    }
+    64%{
+        content:"Freelance|"
+    }
+    65%{
+        content:"Freelanc|"
+    }
+    66%{
+        content:"Freelan|"
+    }
+    67%{
+        content:"Freela|"
+    }
+    68%{
+        content:"Freel|"
+    }
+    69%{
+        content:"Free|"
+    }
+    70%{
+        content:"Fre|"
+    }
+    71%{
+        content:"Fr|"
+    }
+    72%{
+        content:"F|"
+    }
+    73%{
+        content:"|"
+    }
+    /* Photographer word */
+    74%{
+        content:"P|"
+    }
+    75%{
+        content:"Ph|"
+    }
+    76%{
+        content:"Pho|"
+    }
+    77%{
+        content:"Phot|"
+    }
+    78%{
+        content:"Photo|"
+    }
+    79%{
+        content:"Photog|"
+    }
+    80%{
+        content:"Photogr|"
+    }
+    81%{
+        content:"Photogra|"
+    }
+    82%{
+        content:"Photograp|"
+    }
+    83%{
+        content:"Photograph|"
+    }
+    84%{
+        content:"Photographe|"
+    }
+    85%{
+        content:"Photographer|"
+    }
+
+
+    88%{
+        content:"Photographer|"
+    }
+    89%{
+        content:"Photographe|"
+    }
+    90%{
+        content:"Photograph|"
+    }
+    91%{
+        content:"Photograp|"
+    }
+    92%{
+        content:"Photogra|"
+    }
+    93%{
+        content:"Photogr|"
+    }
+    94%{
+        content:"Photog|"
+    }
+    95%{
+        content:"Photo|"
+    }
+    96%{
+        content:"Phot|"
+    }
+    97%{
+        content:"Pho|"
+    }
+    98%{
+        content:"Ph|"
+    }
+    99%{
+        content:"P|"
+    }
+    100%{
+        content:"|"
+    }
+}
+/* end of header */
+/* start of About section */
+.about-sec{
+    padding:4rem 0;
+}
+.parent-about{
+    background-color: white;
+    padding:4rem 3rem;
+}
+.title-about{
+    font-size:1.1rem;
+    font-weight: 600;
+}
+.left-about .progress{
+    margin: 0.5rem 0 1.2rem 0;
+    height: 0.7rem;
+    background-color: #CDE1F8;
+}
+.right-about h5{
+    margin-bottom:3rem;
+    font-size: 32px;
+}
+.right-about p{
+    font-size: 20px;
+    color: #4E4E4E;
+}
+/* end of About section */
+/* start of services section */
+.parent-services i{
+    font-size: 40px;
+}
+.services-icon-div{
+width:100px;
+height:100px;
+border: 8px solid #0078FF;
+border-radius:50%;
+transition: all 0.5s;
+}
+.inner-services-item:hover .services-icon-div{
+    width:100px;
+    height:100px;
+    border: 8px solid #CDE1F8;
+    background-color:#0078FF ;
+    border-radius:50%;
+}
+/* end of services section */
+/* start of numbers section */
+.numbers-sec{
+    padding:128px 0;
+    /* background-color: blue; */
+    background-image: linear-gradient(rgba(0, 120, 255,0.7) , rgba(0, 120, 255,0.7)) , url(./../images/numbers.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size:cover;
+    background-attachment: fixed;
+}
+.parent-numbers i{
+    font-size: 32px;
+}
+.numbers-icon-div{
+    width:90px;
+    height:90px;
+    background-color: transparent;
+    border: 12px solid #CDE1F8;
+    border-radius:50%;
+    transition: all 0.5s;
+}
+.numbers-sec p{
+    font-size: 32px;  
+}
+.numbers-sec span{
+    font-size: 16px;    
+}
+/* end of numbers section */
+/* start of portfolio section */
+.portfolio-sec .card h2{
+    font-size: 20px;
+}
+.portfolio-sec .card p{
+    font-size: 13px;
+    color:#0078ff;
+}
+.portfolio-sec .card span{
+    font-size: 13px;
+    color:#4e4e4e;
+}
+.portfolio-sec .card i{
+    font-size: 40px;
+    color:#0078ff;
+}
+.card .card-img-top{
+    transition: all 0.5s;
+}
+.portfolio-sec .card:hover .card-img-top{
+    transform: scale(1.2);
+}
+.modal-dialog{
+    max-width: 98%;
+}
+.modal{
+    background-image: linear-gradient(rgba(0,0,0,0.8) , rgba(0,0,0,0.8));
+}
+.modal-content .modal-header .btn-close{
+    margin-top: -60px;
+    color:#fff;       
+                     /* i could not change the close button color */
+}
+.modal .carousel-item img{
+    max-width: 80%;
+}
+/* end of portfolio section */
+/* start of work section */
+.work-sec{
+    padding:8rem 0;
+}
+.work-sec .carousel-indicators button{
+    width:12px;
+    height:12px;
+    border-radius: 50%;
+}
+.work-sec .work-xavi figure{
+    width:150px;
+    height:150px;
+}
+.work-sec .work-marta figure{
+    width:102px;
+    height:150px;
+}
+.work-sec .carousel-indicators{
+    bottom:-60px;
+}
+.work-sec p{
+    font-size:20px;
+}
+/* end of work section */
+/* start of blog section */
+.blog-sec .list-group-item{
+    background-color: #F8F8F8;
+}
+.blog-sec .card-bottom-left img{
+    width:32px;
+}
+.category-box{
+    background-color: #0078FF;
+    width:fit-content;
+    position: absolute;
+    left:50%;
+    top:-16px;
+    transform: translate(-50%,-50%);
+}
+.category-box h6{
+    font-size: 12px;
+}
+.blog-sec .card-title a{
+    color:black;
+    transition: all 0.4s;
+}
+.blog-sec .card-title a:hover{
+    color:#0078ff;
+}
+.blog-sec .p-name{
+    color:black;
+    transition: all 0.4s;
+}
+.blog-sec figure:hover .p-name{
+    color:#0078ff;
+}
+/* end of blog section */
+/* start of contact section */
+.contact-sec{
+    padding: 64px 0 48px 0;
+}
+.inner-contact{
+    margin-top: 64px;
+}
+.contact-sec form input:focus,.contact-sec form textarea:focus{
+    border:1px solid #0078ff;
+}
+.contact-sec form button{
+    border-radius: 5rem;
+    padding:10px 24px;
+    background-color: #0078FF;
+    border:0;
+    transition: 0.4s;
+}
+.contact-sec form button:hover{
+    background-color: #3393ff;
+    box-shadow: 0 0 0 4px #CDE1F8;
+}
+.right-contact-sec .info li i{
+    color:#0078FF
+}
+.right-contact-sec .links li{
+    width:50px;
+    height:50px;
+    border:4px solid #0078FF;
+    border-radius: 5rem;
+    background-color: white;
+    transition: 0.4s;
+}
+.right-contact-sec .links li:hover{
+    border:4px solid #CDE1F8;
+    background-color: #0078FF;
+}
+/* end of contact section */
+/* start of footer */
+footer{
+    background-color: #0062D3;
+    color:white;
+}
+/* end of footer */
